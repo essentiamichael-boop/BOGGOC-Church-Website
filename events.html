@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Upcoming events at BOG-GOC: Believer's Culture Conference, Believer's Feast, Stewardship Conference and Tune Your Day.">
+    <title>Events | BOG-GOC</title>
+    <link rel="icon" href="images/favicon.png">
+
+    <!-- Fonts + icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <!-- =====================================================
+         TOP OF PAGE: topbar + navbar + page hero
+         ===================================================== -->
+    <header class="site-top site-top--inner">
+
+        <!-- TOPBAR -->
+        <section class="topbar">
+            <div class="topbar-content">
+                <p>BELIEVER'S CULTURE CONFERENCE '27 | <a href="events.html#bcc" class="register">Register Here</a></p>
+            </div>
+        </section>
+
+        <!-- NAVBAR (same block on every page; the burger menu is pure CSS) -->
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="logo_class">
+                <a href="index.html"><img src="images/logo.png" alt="church_logo"></a>
+            </div>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+            <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></label>
+
+            <div class="nav_links">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="about.html">About Us</a>
+                        <ul class="dropdown-content">
+                            <li><a href="about.html#history">Our History</a></li>
+                            <li><a href="about.html#mission">Our Mission and Vision</a></li>
+                            <li><a href="about.html#beliefs">Our Beliefs and Doctrine</a></li>
+                            <li><a href="about.html#structure">Our Structure</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="events.html" aria-current="page">Events</a>
+                        <ul class="dropdown-content">
+                            <li><a href="events.html#bcc">Believer's Culture Conference</a></li>
+                            <li><a href="events.html#feast">Believer's Feast</a></li>
+                            <li><a href="events.html#stewardship">Stewardship Conference</a></li>
+                            <li><a href="events.html#tune">Tune Your Day</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="watch.html">Watch</a>
+                        <ul class="dropdown-content">
+                            <li><a href="watch.html#sermons">Sermons</a></li>
+                            <li><a href="watch.html#telegram">Telegram Channel</a></li>
+                            <li><a href="watch.html#youtube">Youtube Channel</a></li>
+                            <li><a href="watch.html#documentaries">Documentaries</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="giving.html">Giving</a>
+                        <ul class="dropdown-content">
+                            <li><a href="giving.html#offering">Offering</a></li>
+                            <li><a href="giving.html#kingdom-portion">Kingdom Portion</a></li>
+                            <li><a href="giving.html#financier">Kingdom Financier</a></li>
+                            <li><a href="giving.html#building">Building Project</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+            <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Events</span></p>
+            <h1>Our <span>Events</span></h1>
+            <p class="page-hero__lead">[One sentence inviting people to come and be part of what God is doing.]</p>
+        </section>
+    </header>
+
+
+    <main>
+
+        <!-- =====================================================
+             FEATURED: BELIEVER'S CULTURE CONFERENCE
+             ===================================================== -->
+        <section class="feature reveal" id="bcc">
+            <span class="tag">Featured event</span>
+            <h2>Believer's Culture <span>Conference '27</span></h2>
+            <p>[Two or three lines about the conference: the theme, who it is for and what people will gain.]</p>
+            <ul class="meta">
+                <li><i class="bi bi-calendar-event"></i> [Date]</li>
+                <li><i class="bi bi-geo-alt"></i> [City or "Online"]</li>
+            </ul>
+            <div class="btns">
+                <!-- Replace # with your registration link -->
+                <a href="#" class="btn">Register Here</a>
+                <a href="contact.html" class="btn btn--ghost">Ask a question</a>
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             OTHER EVENTS
+             IMAGE TIP: one photo per event, 16:9, about 1280x720
+             ===================================================== -->
+        <section class="section">
+            <div class="section-head reveal">
+                <span class="eyebrow">More events</span>
+                <h2 class="section-title">Gather with us <span>all year round</span></h2>
+            </div>
+
+            <div class="grid grid--3">
+
+                <article class="event-card reveal" id="feast">
+                    <div class="img-frame">
+                        <span class="date-badge">[Date]</span>
+                        <!-- IMAGE: photo from a past Believer's Feast, 1280x720 -->
+                        <img src="images/event-feast.jpg" alt="Believer's Feast">
+                    </div>
+                    <div class="event-card__body">
+                        <span class="tag">[Annual]</span>
+                        <h3>Believer's Feast</h3>
+                        <p>[Two lines describing this event.]</p>
+                        <ul class="meta">
+                            <li><i class="bi bi-calendar-event"></i> [Date and time]</li>
+                            <li><i class="bi bi-geo-alt"></i> [Venue or Online]</li>
+                        </ul>
+                        <a href="#" class="btn">Register</a>
+                    </div>
+                </article>
+
+                <article class="event-card reveal" id="stewardship">
+                    <div class="img-frame">
+                        <span class="date-badge">[Date]</span>
+                        <!-- IMAGE: photo from a past Stewardship Conference, 1280x720 -->
+                        <img src="images/event-stewardship.jpg" alt="Stewardship Conference">
+                    </div>
+                    <div class="event-card__body">
+                        <span class="tag">[Annual]</span>
+                        <h3>Stewardship Conference</h3>
+                        <p>[Two lines describing this event.]</p>
+                        <ul class="meta">
+                            <li><i class="bi bi-calendar-event"></i> [Date and time]</li>
+                            <li><i class="bi bi-geo-alt"></i> [Venue or Online]</li>
+                        </ul>
+                        <a href="#" class="btn">Register</a>
+                    </div>
+                </article>
+
+                <article class="event-card reveal" id="tune">
+                    <div class="img-frame">
+                        <span class="date-badge">[Daily / Weekly]</span>
+                        <!-- IMAGE: graphic or photo for Tune Your Day, 1280x720 -->
+                        <img src="images/event-tune.jpg" alt="Tune Your Day">
+                    </div>
+                    <div class="event-card__body">
+                        <span class="tag">[Online]</span>
+                        <h3>Tune Your Day</h3>
+                        <p>[Two lines describing this event.]</p>
+                        <ul class="meta">
+                            <li><i class="bi bi-clock"></i> [Time]</li>
+                            <li><i class="bi bi-broadcast"></i> [Where to join]</li>
+                        </ul>
+                        <a href="#" class="btn">Join</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="cta reveal">
+            <h2>Missed an event?</h2>
+            <p>Watch the full videos of our past services and events any time.</p>
+            <div class="btns">
+                <a href="watch.html" class="btn">Watch now</a>
+            </div>
+        </section>
+
+    </main>
+
+
+        <!-- FOOTER (same block on every page) -->
+    <footer class="footer" id="social">
+        <div class="footer__grid">
+            <div class="footer__brand">
+                <img src="images/logo.png" alt="BOG-GOC logo" class="footer__logo">
+                <p class="foo">We are a family of love sent to depopulate hell and populate heaven, r
+                    aising effective ministers globally for God's work.
+                </p>
+                <div class="socials">
+                    <!-- Put your real links in each href -->
+                    <a href="https://youtube.com/@breathofgodchurch?si=yYR_LFVX8w0IuhoM" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    <a href="https://t.me/c/1762657622/447" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100080072040833" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com/breath_of_god_global_outreach?obrf=ZHB6aGRyZ3VwOTBl" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer__col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="watch.html">Watch</a></li>
+                    <li><a href="giving.html">Giving</a></li>
+                    <li><a href="ministries.html">Serve &amp; Cell Groups</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col serr">
+                <h4>Service Times</h4>
+                <ul>
+                    <li>Sunday Service: 08:00 AM</li>
+                    <li>Wednesday Study: 05:00 PM</li>
+                    <li>Cell Groups: Fridays, 05:00PM]</li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4>Contact</h4>
+                <ul class="footer__list">
+                    <li><i class="bi bi-geo-alt"></i> Behind Taji Compound, <br>
+                    Agemowo, Badagry,<br>
+                Lagos, Nigeria</li>
+                    <li><i class="bi bi-telephone"></i>09034342798</li>
+                    <li><i class="bi bi-envelope"></i>boglcfamily@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>&copy; 2026 BOG-GOC. All rights reserved.</p>
+            <a href="#top">Back to top <i class="bi bi-arrow-up"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
